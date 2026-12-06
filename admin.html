@@ -11,6 +11,14 @@
   <link rel="stylesheet" href="css/admin.css?v=__BUILD__" />
 </head>
 <body class="admin-body">
+  <!-- Блокировка: меню не оплачено. Чтобы снять — удалить этот блок и вернуть подключение js/admin.js внизу -->
+  <div id="unpaid-lock" style="position:fixed;inset:0;z-index:2147483647;display:flex;align-items:center;justify-content:center;padding:24px;background:rgba(10,10,12,.92);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);font-family:system-ui,-apple-system,sans-serif;">
+    <div style="max-width:420px;width:100%;background:#1c1c20;color:#fff;border:1px solid #3a3a40;border-radius:16px;padding:32px 28px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.5);">
+      <div style="font-size:44px;line-height:1;margin-bottom:16px;">🔒</div>
+      <h2 style="margin:0 0 12px;font-size:22px;">Меню не оплачено</h2>
+      <p style="margin:0;color:#b5b5bd;font-size:15px;line-height:1.5;">Изменения недоступны. Для восстановления доступа к админ-панели обратитесь к разработчику.</p>
+    </div>
+  </div>
   <div class="admin-ambient" aria-hidden="true"></div>
 
   <!-- Sign-in: a GitHub token with write access to the menu repository -->
@@ -205,6 +213,6 @@
   <div id="adminToast" class="admin-toast" role="alert" hidden></div>
 
   <script src="js/config.js?v=__BUILD__"></script>
-  <script src="js/admin.js?v=__BUILD__"></script>
+  <!-- <script src="js/admin.js?v=__BUILD__"></script> -->
 </body>
 </html>
